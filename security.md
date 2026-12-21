@@ -148,6 +148,6 @@ Usa el botón de la sección de inicio rápido.
 
 ---
 
-*Rust · Actualizado 2026-12-20 · Compartido bajo licencia MIT*
+*Rust · Actualizado 2026-12-21 · Compartido bajo licencia MIT*
 
-<!-- last reviewed 2026-12-20 -->
+<!-- last reviewed 2026-12-21 -->
